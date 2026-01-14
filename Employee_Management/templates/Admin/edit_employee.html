@@ -1,0 +1,33 @@
+{% extends 'Admin/index.html' %}
+{% block container %}
+
+<div class="container">
+         
+    
+        <h4 class="p-1 my-3 alert alert-success text-dark text-center">Update Employee</h4>
+  
+    <form action="" method="post">
+     {% csrf_token %}
+   
+        
+        
+     <div class="mb-3">
+         <label for="formGroupExampleInput" class="form-label">Employee Name</label>
+         <input type="text" value="{{employee.name}}" class="form-control" id="formGroupExampleInput" name="update_name" placeholder="Enter Employee Name">
+       </div>
+  
+       <div class="mb-3">
+         <label for="formGroupExampleInput2" class="form-label">Employee Address</label>
+         <input type="text" value="{{employee.address}}"  class="form-control" id="formGroupExampleInput2" name="update_address" placeholder="Enter Employee Address">
+       </div>
+       <div class="mb-3">
+         <label for="formGroupExampleInput" class="form-label">Employee Contact</label>
+         <input type="number" value="{{employee.phone}}"  class="form-control" id="formGroupExampleInput" name="update_phone" placeholder="Enter Employee Phone Number">
+       </div>
+
+         <button type="Submit" class="btn btn-success btn-sm">Update</button>
+  
+    </form>
+
+  </div>
+{% endblock container %}

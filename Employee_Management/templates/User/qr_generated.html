@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qrcode</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+        <style>
+            body {
+                resize: none; /* Disable resizing for the entire window */
+                overflow: hidden; /* Prevent scrollbars due to the resizing */
+            }
+        </style>
+
+</head>
+<body>
+    <h3 class="text-center">QR Code Generated<h3>
+<!--        <h3 class="text-center">Employee ID : <span class="text-danger">{{ employee.id}} </span></h3>-->
+<!--     <h3 class="text-center">Employee Name:  <span class="text-danger">{{ employee.name }} </span></h3>-->
+ <div class="text-center">
+    <img src="{{ employee.qr_code.url }}" alt="QR Code" width="200px" class="img-fluid" height="200px">
+ </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</html>
